@@ -1,0 +1,224 @@
+question_key,question_id,question_text,response_type,scale_used,mapped_dimension,ethics_sensitivity,dbt_updated_at
+4c926747b24135d36fda40402c50ad6f,PRB_Q01_FREQUENCY,"In the past 30 days, how often did you use cannabis?",Single choice,Ordinal categorical,Use Pattern Context,Low,2026-05-12 18:59:25.329 -0400
+4d76af3c62bf58d6ac1d5629bc3d9fd3,PRB_Q02_CONTEXT,"When you used cannabis, it was most often:",Single choice,Categorical,Context of Use,Low,2026-05-12 18:59:25.329 -0400
+55e0e96fd177fd1a16b8e32952da77c0,PRB_Q03_TIME_PATTERN,When do you most often use cannabis?,Single choice,Categorical,Circadian Pattern,Low,2026-05-12 18:59:25.329 -0400
+93c5ab92304fd651a42461ebf6110d7f,PRB_Q04_FORMAT,"In the past 30 days, which format did you use most often?",Single choice,Categorical,Consumption Modality,Low,2026-05-12 18:59:25.329 -0400
+850b7af11fdba4a6b31c60ddf5fa78a6,PRB_Q05_CHANGE,"Compared to the previous 30 days, your cannabis use:",Single choice,Directional,Trajectory Signal,Medium,2026-05-12 18:59:25.329 -0400
+f4e92426d433bc1599ce832513ea199d,PRB_Q06_PRIMARY_INTENT,What is your main reason for using cannabis most often?,Single choice,Categorical,Intentionality Index,Medium,2026-05-12 18:59:25.329 -0400
+eb493a638f1affcfcf82e1052469141c,PRB_Q07_SECONDARY_INTENT,Do you have a secondary reason for using cannabis?,Single choice,Categorical,Intentionality Index,Medium,2026-05-12 18:59:25.329 -0400
+ccdb7884f29f7d33af445b490c71e22c,PRB_Q08_INTENTIONALITY,How intentional does your cannabis use feel overall?,Likert,1–5,Intentionality Index,Medium,2026-05-12 18:59:25.329 -0400
+c6338db2e705f08986c200291c1d3015,PRB_Q09_PLANNING,"Most of the time, is your cannabis use:",Likert,1-5,Intentionality Index,Medium,2026-05-12 18:59:25.329 -0400
+06cb6eb0b55e3909b413fc7692f04021,PRB_Q10_INTENT_MET,"Overall, did cannabis fulfill your reason for use?",Likert,1-5,Fit Index,Medium,2026-05-12 18:59:25.329 -0400
+1e10674d8d47741d59f349e707a8392f,PRB_Q11_BENEFIT,Overall benefit experienced:,Likert,1–5,Balance Index,Medium,2026-05-12 18:59:25.329 -0400
+d8f9e3eba9f823e394b385b2dc0df4fd,PRB_Q12_DOWNSIDE,Overall downsides experienced:,Likert,1–5,Balance Index,Medium,2026-05-12 18:59:25.329 -0400
+494021581a95e279c8e7d93c28596c5b,PRB_Q13_NEXT_DAY,How did you generally feel after the effects wore off?,Single choice,Categorical,Balance Index,Medium,2026-05-12 18:59:25.329 -0400
+a6014512744914440381bbf23331f0b0,PRB_Q14_REGRET,Are there times when using cannabis feels misaligned or you regret having consumed?,Single choice,Ordinal,Fit Index,Medium,2026-05-12 18:59:25.329 -0400
+e72edf76bab7455981d41c8769809978,PRB_Q15_PAUSE_CONFIDENCE,"If you wanted to take a break from using cannabis, how confident are you that you could?",Likert,1–5,Self-Regulation Signal,High,2026-05-12 18:59:25.329 -0400
+3b2cff05364865e18a8fcd41b206dc8c,PRB_Q16_BREAK_TAKEN,"In the past 30 days, did you intentionally pause or reduce your cannabis use?",Single choice,Binary,Self-Regulation Signal,Medium,2026-05-12 18:59:25.329 -0400
+fd7ef34f2c3d7ccf165d1dbb3174a4b2,PRB_Q17_BOUNDARIES,How much do you agree with this statement? “I generally have clear personal boundaries around cannabis use.,Likert,1–5,Self-Regulation Signal,Medium,2026-05-12 18:59:25.329 -0400
+204f6941c1a3146933910bdbff024bd2,PRB_Q18_AUTOMATICITY,"The last time I consumed cannabis, my use felt:",Likert,1-5,Self-Regulation Signal,Medium,2026-05-12 18:59:25.329 -0400
+d2042d9facb0a73f043f76f26edf721d,PRB_Q19_DESIRE_CHANGE,Do you want to change anything about your cannabis use right now?,Single choice,Categorical,Self-Regulation Signal,High,2026-05-12 18:59:25.329 -0400
+4fdd5f5e54215a0000079e6c92d0e420,PRB_Q20_LEARNING,How much do you agree with this statement? “Using cannabis helped me learn something about myself.,Likert,1–5,Learning & Awareness,Medium,2026-05-12 18:59:25.329 -0400
+742f0937c545978cd2199ba6a80a18c6,PRB_Q21_REFLECTION,Is there anything you noticed about your relationship with cannabis this month?,Open text,N/A,Qualitative Insight,High,2026-05-12 18:59:25.329 -0400
+6657e58af5e91097e2113d91d463a926,MCB_Q01_CONTEXT_TRIGGER,"In the past 30 days, why did you purchase cannabis?",Multiple choice,Categorical,Decision Context Index,Low,2026-05-12 18:59:25.329 -0400
+73a27d4ed95c44d642b8af7c98d0c929,MCB_Q02_PURCHASE_STATE,"Thinking about the last time you purchased cannabis, were you feeling:",Single choice,Categorical,Decision Context Index,Medium,2026-05-12 18:59:25.329 -0400
+e4fcec7504e2bf48051fd19b575c1d71,MCB_Q03_PLANNING_LEVEL,Most of my cannabis purchases are:,Likert,1-5,Decision Context Index,Low,2026-05-12 18:59:25.329 -0400
+9586fd7e0a610b59662bbcb8a7137383,MCB_Q04_INFO_SOURCE,"When shopping for cannabis, what influences your purchase decision most often?",Multi-select,N/A,Choice Friction Index,Low,2026-05-12 18:59:25.329 -0400
+694980358aea95120277de3c9b78ab1c,MCB_Q05_OVERWHELM,How much do you agree with this statement “I often feel overwhelmed by the number of options available”,Likert,1–5,Choice Friction Index,Low,2026-05-12 18:59:25.329 -0400
+2ac7b1e9465750749503bb3ad4e87dc0,MCB_Q06_DEFAULT,"When unsure about what to buy, I tend to choose:",Single choice,Categorical,Choice Friction Index,Low,2026-05-12 18:59:25.329 -0400
+2391845f1525618083f8658978eafb58,MCB_Q07_EXPECTED_OUTCOME,How much do you agree with this statement “I usually know what to expect before buying a trying a new product“,Likert,1–5,Expectation Alignment Index,Low,2026-05-12 18:59:25.329 -0400
+87d2442bcb03e5a9062e452784a4075a,MCB_Q08_EXPECT_SOURCE,Your expectations are most often shaped by:,Single choice,Categorical,Expectation Alignment Index,Low,2026-05-12 18:59:25.329 -0400
+2efef0e6f25a023ef30e2a6f1476337f,MCB_Q09_CONFIDENCE,"At the time of purchase, how confident do you usually feel in your choice?",Likert,1–5,Expectation Alignment Index,Low,2026-05-12 18:59:25.329 -0400
+36241885eb707c665b2a55030f309783,MCB_Q10_INTENT_MET,"Overall, the product experience matched what you were looking for.",Likert,1–5,Experience Quality Index,Low,2026-05-12 18:59:25.329 -0400
+e6e5a5efc449629c3e9ea03983aeb2ed,MCB_Q11_EXPERIENCE_QUALITY,"Overall, the quality of the experience felt:",Likert,1–5,Experience Quality Index,Low,2026-05-12 18:59:25.329 -0400
+57e58d590c6a0b462fabe84b340eb4b3,MCB_Q12_EMOTIONAL_RESIDUE,"After using the product, you felt:",Single choice,Categorical,Experience Quality Index,Medium,2026-05-12 18:59:25.329 -0400
+396524eb9df3ecc812e1cbbc67843c30,MCB_Q13_MISMATCH,"How much do you agree with this statement? “I was disappointed with my cannabis purchase because the product didn’t meet my expectations""",Likert,1–5,Friction Index,Low,2026-05-12 18:59:25.329 -0400
+dcdb056f00163fe4cfbe213bde846e5e,MCB_Q14_INCONSISTENCY,I experienced product inconsistency across repeat purchases of the same brand,Likert,1–5,Friction Index,Low,2026-05-12 18:59:25.329 -0400
+9b02ecb6a04edbc9cf795ec32580b2c4,MCB_Q15_REGRET,How regretful did you feel about that purchase?,Likert,1–5,Friction Index,Medium,2026-05-12 18:59:25.329 -0400
+3363e98dfe9bd2b0a7be5e4d4a8877b7,MCB_Q16_REPEAT,How likely are you to repurchase cannabis products you enjoy?,Likert,1–5,Recommendation Confidence Index,Low,2026-05-12 18:59:25.329 -0400
+220e4f2a26b5d16aa08b53b2ba3c8603,MCB_Q17_RECOMMEND,How likely are you to recommend a product you enjoyed to others?,Likert,1–5,Recommendation Confidence Index,Low,2026-05-12 18:59:25.329 -0400
+d030a17fd689de4c0082e71367b002f9,MCB_Q18_CONFIDENCE,How much do you agree with this statement? “I usually feel confident knowing who a product would be right for./ recommending a product to someone”,Likert,1–5,Recommendation Confidence Index,Low,2026-05-12 18:59:25.329 -0400
+c72c540d31fbb6aa18a405607f3e1ad5,MCB_Q19_BRAND_TRUST,“I am more likely to purchase a brand I trust”,Likert,1–5,Brand Trust Index,Low,2026-05-12 18:59:25.329 -0400
+d599f78802b6357122e33c98debee817,MCB_Q20_OVERPROMISE,Some brands feel like they promise more than they deliver.,Likert,1–5,Brand Trust Index,Low,2026-05-12 18:59:25.329 -0400
+b5d7e6f1bcb5ec67dddac274ddb2caf5,MCB_Q21_ALIGNMENT,I feel more comfortable buying from brands that are honest and transparent.,Likert,1–5,Brand Trust Index,Low,2026-05-12 18:59:25.329 -0400
+97db8cc8e5075ac1a89148a7f5d15621,MCB_Q22_LEARNING,My product experiences have helped me better understand what works for me.,Likert,1–5,Market Learning Index,Low,2026-05-12 18:59:25.329 -0400
+37b8a8e5db9e42e11dee7c529b43a79b,MCB_Q23_ADJUSTMENT,I have adjusted my future purchases based on past experiences.,Likert,1–5,Market Learning Index,Low,2026-05-12 18:59:25.329 -0400
+44ac37b231972fa8057d3c238c096013,MCB_Q24_OPEN_REFLECTION,"In the past month, is there anything you've noticed or become more aware of regarding your choices of cannabis products (such as types/formats, strains, potency, sources, brands, or amounts)?",Open text,N/A,Qualitative Insight,Medium,2026-05-12 18:59:25.329 -0400
+bcb13690e263f4bb34f942ca7ee2a277,PCB_Q01_COMMUNITY_MOTIVATION,What motivates you to participate in the BTA community?,Multi-select (max 3),N/A,Community Motivation Index,Low,2026-05-12 18:59:25.329 -0400
+9e8e8633053129df6a4af811710e6098,PCB_Q02_CONTENT_VALUE,Which types of content do you find most valuable on the BTA platform?,Rank top 5,Ranked,Content Value Index,Low,2026-05-12 18:59:25.329 -0400
+a281c252c11854e4ce3ab2e2268b0e23,PCB_Q03_ENGAGEMENT_FREQUENCY,"How often do you want to engage with new BTA content (articles, videos, surveys)?",Single-select,Categorical,Engagement Rhythm Signal,Low,2026-05-12 18:59:25.329 -0400
+69c3d060b5503ec7170716303f2ca1a4,PCB_Q04_SURVEY_MOTIVATORS,What would make you more likely to complete surveys or participate in research?,Multi-select (max 3),N/A,Research Participation Index,Low,2026-05-12 18:59:25.329 -0400
+51e0135741be881bbdd8735db5ee311d,PCB_Q05_REWARD_PREFERENCE,What types of rewards are most appealing to you?,Multi-select (max 3),N/A,Incentive Preference Index,Low,2026-05-12 18:59:25.329 -0400
+75aa08570cf3ff8990efcd008fc27892,PCB_Q06_FOCUS_AREAS_2026,What areas would you like BTA to focus more this year?,Multi-select (max 3),N/A,Strategic Direction Signal,Medium,2026-05-12 18:59:25.329 -0400
+1267f67e2b50449575b8f2a5412e5185,PCB_Q07_FEATURE_REQUESTS,Which new features or upgrades would make your BTA experience even better?,Multi-select (max 3),N/A,Product Opportunity Index,Low,2026-05-12 18:59:25.329 -0400
+ffcf4d300c8f2a3639258db94a94b137,PCB_Q08_NPS,How likely are you to recommend BTA to others?,Single-select,1–10 scale,Advocacy / NPS,Low,2026-05-12 18:59:25.329 -0400
+673bee35e053fc12d85f5eb376b26809,PCB_Q09_WISHLIST,What’s one thing you’d like to see added to the BTA experience?,Open text,N/A,Qualitative Signal,Medium,2026-05-12 18:59:25.329 -0400
+9b99060a0de8179dfd9dcfdd29202b9a,PCB_Q10_OPEN_FEEDBACK,Anything else you’d like to share about how BTA can make your experience more valuable or engaging?,Open text,N/A,Qualitative Signal,Medium,2026-05-12 18:59:25.329 -0400
+13381f972ef06792c27bb27377e886bb,PDB_Q01_CAREER_MOTIVATION_TOP,What motivates you most in your cannabis career right now?,Multi-select (max 3),N/A,Career Motivation Index,Medium,2026-05-12 18:59:25.329 -0400
+6f9ac750d09e9885c2bba6782d448506,PDB_Q02_LEARNING_PREFERENCE,How do you prefer to learn new skills or information?,Single-select,Categorical,Learning Modality Index,Low,2026-05-12 18:59:25.329 -0400
+b9307cb11019e68c0b61c1630dbc5c0e,PDB_Q03_SKILLS_TO_DEVELOP,What types of professional topics or skills would you most like to develop?,Multi-select (max 3),N/A,Skill Development Index,Low,2026-05-12 18:59:25.329 -0400
+78b027a8f29fb15fd2193c2713e62046,PDB_Q04_CONTENT_MORE_OF,What type of content would you like to see more of on BTA?,Multi-select (max 3),N/A,Content Demand Signal,Low,2026-05-12 18:59:25.329 -0400
+a5d367bf195dfa1aa32f9db815a6ed4e,PDB_Q05_FUTURE_IMPORTANCE_RANK,"When you think about your future in this industry, what’s most important to you?",Rank top 5,Ranked,Career Aspiration Index,Medium,2026-05-12 18:59:25.329 -0400
+6c6678b2ead3adae7acf259ae2f2b5de,PDB_Q06_MICROLEARNING_LIKELIHOOD,"How likely are you to participate in BTA micro-learning courses (short modules, quizzes, or certification badges)?",Single-select,Categorical,Education Adoption Signal,Low,2026-05-12 18:59:25.329 -0400
+fe7d4cab5fa9e0acc681e870e40a3f16,PDB_Q07_SUPPORT_REQUEST_OPEN,What’s one thing BTA could create or offer that would help you grow professionally or feel more supported in your role?,Open text,N/A,Qualitative Career Signal,Medium,2026-05-12 18:59:25.329 -0400
+ef2f1e9dae461f48fe019647305fa6b4,PDB_Q08_SIGNUP_INSPIRED,What inspired you to sign up for Budtenders Association?,Multi-select,N/A,Entry Motivation Index,Low,2026-05-12 18:59:25.329 -0400
+8dc5fccaceaed11bd2b8241d04d70f72,PDB_Q09_CAREER_MOTIVATES_SELECT_ALL,What motivates you in your cannabis career?,Multi-select,N/A,Value Orientation Index,Medium,2026-05-12 18:59:25.329 -0400
+dbc5a0024b9137bdc6eacbcef8f22c69,PDB_Q10_EXCITING_CONTENT_OPPS,What kind of content or opportunities are most exciting to you?,Multi-select,N/A,Engagement Preference Index,Low,2026-05-12 18:59:25.329 -0400
+c96a4ffa3a5ac577fe91845f2de352d0,PDB_Q11_SUPPORT_NEEDS,How can Budtenders Association support you right now?,Multi-select,N/A,Support Needs Index,Medium,2026-05-12 18:59:25.329 -0400
+646de4fa6088b8e395478247dbb9a380,PDB_Q12_FAVORITE_LEARNING_WAY,What is your favorite way to learn about the cannabis industry?,Single-select,Categorical,Learning Preference Signal,Low,2026-05-12 18:59:25.329 -0400
+b00875b6eb3f2da2e0ea3c84031387a8,CIB_Q01_PCT_INTERACT,"On a typical day, of all the customers that walk into the store, what is the percentage (%) of people you interact with?",Numeric entry,Percentage,Interaction Coverage Index,Medium,2026-05-12 18:59:25.329 -0400
+fc25d7c1d7cd3eac3d375b8ae6180ba1,CIB_Q02_AVG_INTERACTIONS,Estimate the average number of customer interactions you have on an average day at work.,Single-select,Categorical,Interaction Load Index,Medium,2026-05-12 18:59:25.329 -0400
+3659295882594156e8702f2ccf5de120,CIB_Q03a_PCT_KNOW_VS_DECIDE,What percentage (%) of your customers: Come in already knowing the product want,Numeric entry (2 fields),Percentage (constraint),Decision Influence Split,Medium,2026-05-12 18:59:25.329 -0400
+fcf60f44834073be739555a98fcc1e15,CIB_Q03b_PCT_KNOW_VS_DECIDE,What percentage (%) of your customers: Decide in-store,Numeric entry (2 fields),Percentage (constraint),Decision Influence Split,Medium,2026-05-12 18:59:25.329 -0400
+3d309901b67f08d7a6db2c2e4a02a1cc,CIB_Q04_RECS_PER_DECISION,"On average, how many recommendations do you provide to a customer before they make a purchasing decision?",Single-select,Numeric categorical,Recommendation Depth Index,Medium,2026-05-12 18:59:25.329 -0400
+67eaab4b22e1ae475811f2c5ac2d0697,CIB_Q05_RECOMMENDATION_CONVERSION_10,"Out of every 10 customers you speak to, how many would you say leave the store having purchased your recommendation?",Single-select,Discrete 1–10,Recommendation Conversion Index,Medium,2026-05-12 18:59:25.329 -0400
+0befcc8256c9d4f7b54ebd898df871f0,CIB_Q06_INTRO_NEW_BRANDS_FREQ,How often do you introduce customers to new brands or products?,Single-select,Categorical,Discovery Mediation Index,Low,2026-05-12 18:59:25.329 -0400
+7168e8bd8bad63b519cb5a25db3eb61d,CIB_Q07_PCT_REGULARS,How many of your customers are regulars? Write as %.,Numeric entry,Percentage,Relationship Continuity Index,Medium,2026-05-12 18:59:25.329 -0400
+0868e446410d4dc066999d024f485d45,CIB_Q08_FACTORS_INFLUENCE_1_5,"On a scale of 1 to 5, how influential are the following factors to your customers when selecting products?",Grid,Likert 1–5,Influence Driver Index,Low,2026-05-12 18:59:25.329 -0400
+003b2f370f5df314534f369e45662bfe,CIB_Q09_RECOMMEND_ATTRIBUTES_IMPORTANCE,How important are each of these attributes when determining the right product to recommend to a customer?,Grid,Ordinal,Recommendation Criteria Index,Medium,2026-05-12 18:59:25.329 -0400
+300613930dd846dba8b23ae2b9cf82c7,CIB_Q10_CUSTOMER_KNOWLEDGE_FLOWER,How much cannabis knowledge does your average customer have about pre-rolls and dried flower?,Grid,Ordinal,Knowledge Gradient Index,Low,2026-05-12 18:59:25.329 -0400
+066ea0000edd32c98c7aa5d2150fea4c,CIB_Q11_CUSTOMER_KNOWLEDGE_2_0,"How much cannabis knowledge does your average customer have about 2.0 products (vapes, edibles, and concentrates)?",Grid,Ordinal,Knowledge Gradient Index,Low,2026-05-12 18:59:25.329 -0400
+af853394004ca2c1cb84a9b01f68df3b,CIB_Q12_PCT_INTERESTED_LEARNING,"Roughly what percentage of customers are interested in learning more about cannabis (i.e. genetics, lineage, growing practices, extraction techniques, terpenes)?",Single-select,Categorical,Learning Demand Signal,Low,2026-05-12 18:59:25.329 -0400
+753a3ca662c2f72a65f0c9df12b1510b,CIB_Q13_KNOWLEDGE_HIGHER_QUALITY,Are knowledgeable customers more likely to purchase higher quality products?,Single-select,Categorical,Quality Elasticity Index,Medium,2026-05-12 18:59:25.329 -0400
+33e9b3992c8645d50207f6966516cae2,CIB_Q14_TOP_SHELF_CONTINUATION,"On a scale of 1 to 5, how likely is a customer who has tried a high-quality product going to continue purchasing top shelf?",Single-select,Likert 1–5,,,2026-05-12 18:59:25.329 -0400
+54253ffcfe014fac605d53f35b44ce1a,CTB_Q01_SPEAK_BUDTENDER_FREQ,"When shopping for cannabis, how often do you speak with a budtender before making a purchase?",Single-select,Categorical,Budtender Reliance Index,Low,2026-05-12 18:59:25.329 -0400
+43638ceac81f8d61961426256219daf5,CTB_Q02_BUDTENDER_INFLUENCE,How much do budtender recommendations influence your final purchase decision?,Single-select,Categorical,Recommendation Influence Index,Low,2026-05-12 18:59:25.329 -0400
+98f556805e310c3ee7fd7671613329f9,CTB_Q03_TRUST_DRIVERS,What makes you most likely to trust a budtender’s recommendation?,Multi-select (max 3),N/A,Trust Formation Drivers,Low,2026-05-12 18:59:25.329 -0400
+36598e7880866a59637e9d70949cc2cb,CTB_Q04_GUIDANCE_CATEGORIES,For which product categories do you rely most on budtender guidance?,Multi-select (max 3),N/A,Guidance Dependency Index,Low,2026-05-12 18:59:25.329 -0400
+443935cff54771803c76120c8e088ea2,CTB_Q05_SELF_KNOWLEDGE_CHANGE,How would you rate your own cannabis knowledge today compared to when you first started purchasing legally?,Single-select,Categorical,Knowledge Growth Signal,Low,2026-05-12 18:59:25.329 -0400
+754f9be5366d0a1373c2a2b80d3aca7e,CTB_Q06_ASK_HELP_FUTURE,How likely are you to ask for a budtender’s help in the future?,Single-select,1–10 scale,Future Reliance Signal,Low,2026-05-12 18:59:25.329 -0400
+28346c778d00fa86ad80267d2666bfdc,CTB_Q07_POSITIVE_MEMORABLE_OPEN,What’s one thing a budtender has done that made your experience more positive or memorable?,Open text,N/A,Qualitative Trust Signal,Medium,2026-05-12 18:59:25.329 -0400
+827b91ae619a2b0707f50f4e3c257eda,CTB_Q08_BRAND_FAMILIARITY,How familiar are you with cannabis brands currently available in your province?,Single-select,Categorical,Brand Awareness Index,Low,2026-05-12 18:59:25.329 -0400
+9cdd48dd7f55be84bad1adba68b42fdd,CTB_Q09_BRAND_INFLUENCE,"When choosing a cannabis product, how much does brand name influence your decision?",Single-select,Categorical,Brand Weight Index,Low,2026-05-12 18:59:25.329 -0400
+79d153a2f306f44111df5db325609d2c,CTB_Q10_BRAND_TRUST_FACTORS,Which of the following factors make you trust a cannabis brand?,Multi-select (max 3),N/A,Brand Trust Drivers,Low,2026-05-12 18:59:25.329 -0400
+b73075395586c6ab60d39c36ca012872,CTB_Q11_BRAND_LOSE_TRUST,Which factors make you lose trust in a cannabis brand?,Multi-select (max 3),N/A,Brand Risk Signals,Low,2026-05-12 18:59:25.329 -0400
+334ea26eaf7791fbb4f9f880778e4603,CTB_Q12_REPEAT_BRAND_BEHAVIOR,How often do you purchase or recommend products from the same brand more than once?,Single-select,Categorical,Repeat Purchase Index,Low,2026-05-12 18:59:25.329 -0400
+b885367962b7ea92f9d84e552bf3179e,CTB_Q13_BRAND_ASSOCIATIONS,"Thinking about your preferred cannabis brand(s), what do you associate most strongly with them?",Multi-select (max 3),N/A,Brand Meaning Index,Low,2026-05-12 18:59:25.329 -0400
+bf6ab238d82277bdbcb2f047ea257491,CTB_Q14_BRAND_LOYALTY_LEVEL,How would you describe your overall level of brand loyalty in cannabis?,Single-select,Categorical,Loyalty Strength Index,Low,2026-05-12 18:59:25.329 -0400
+b0feae1b48d2d67a575666a377ef4383,CTB_Q15_INCREASE_LOYALTY,Which of the following would most increase your loyalty or trust in a brand?,Single-select,N/A,Loyalty Levers Index,Low,2026-05-12 18:59:25.329 -0400
+7de3125f1deb9cbf5aa391cd4c35a3ef,CTB_Q16_BRANDS_UNDERSTAND_YOU,How much do you feel cannabis brands understand the needs and perspectives of people like you?,Single-select,Categorical,Brand Empathy Index,Medium,2026-05-12 18:59:25.329 -0400
+8d0603eec5d1b7771d83e35384d5f292,CTB_Q17_STANDOUT_BRAND_OPEN,"What’s one brand that stands out to you right now (for better or worse), and why?",Open text,N/A,Qualitative Brand Signal,Medium,2026-05-12 18:59:25.329 -0400
+2943c3d58d6b8ceebdb1612f00a12da5,CTB_Q18_SHOP_MOTIVATION,What usually motivates you to shop for cannabis?,Multi-select (max 3),N/A,Purchase Motivation Index,Medium,2026-05-12 18:59:25.329 -0400
+f65898c25fbee155072696a72a632fe0,CTB_Q19_SHOP_FREQUENCY,How often do you shop for cannabis products (in-store or online)?,Single-select,Categorical,Purchase Frequency Index,Low,2026-05-12 18:59:25.329 -0400
+87d9fcc47069d2c486e08fd2383f1e0c,CTB_Q20_SHOP_CHANNEL,Where do you most often shop for cannabis?,Single-select,Categorical,Channel Preference Index,Low,2026-05-12 18:59:25.329 -0400
+0fe39a36ff024b9330c2882b47e29619,CTB_Q21_STORE_CHOICE_FACTORS,"When deciding where to shop, what factors are most important to you?",Multi-select (max 3),N/A,Retail Choice Drivers,Low,2026-05-12 18:59:25.329 -0400
+262f713fd6e299f731eefd4719400c0d,CTB_Q22_DISCOVER_NEW_BRANDS,How do you usually discover new cannabis brands or products?,Multi-select (max 3),N/A,Discovery Channels Index,Low,2026-05-12 18:59:25.329 -0400
+935bfcc7867ac6a93d6fdfb687a47c03,CTB_Q23_FIRST_IMPRESSION_FACTORS,"When you try a product for the first time, what matters most in your initial impression?",Multi-select (max 3),N/A,Experience Expectation Index,Medium,2026-05-12 18:59:25.329 -0400
+d24eb05304f00be7f37f2b8458a82061,CTB_Q24_AFTER_TRY_NEXT_STEP,"After trying a new product at home, what are you most likely to do next?",Single-select,Categorical,Post-Trial Behavior Index,Low,2026-05-12 18:59:25.329 -0400
+438ea498135e7240e664793c00e229e3,CTB_Q25_NEGATIVE_EXPERIENCE_REACT,"If you had a negative experience with a product or brand, how do you usually react?",Single-select,Categorical,Negative Experience Response,Medium,2026-05-12 18:59:25.329 -0400
+6a35a45b387ae560e762cd6fdcf5a580,CTB_Q26_RETURN_TO_STORE_DRIVERS,What makes you most likely to return to a store or repurchase from a brand?,Single-select,N/A,Retention Drivers Index,Low,2026-05-12 18:59:25.329 -0400
+f146f1030f9eb431dfd7c633105299a5,CTB_Q27_IMPROVE_EXPERIENCE_OPEN,"Looking at your overall shopping experience, what’s one thing cannabis retailers or brands could do to make it better for you?",Open text,N/A,Qualitative CX Insight,Medium,2026-05-12 18:59:25.329 -0400
+30ed22017d2095e25858af814c0c7c6b,IMB_Q01_INSTORE_ELEMENTS_TOP,"When you think about the in-store shopping experience, which of the following elements influence purchase decisions the most?",Multi-select (max 3),N/A,Physical Influence Index,Low,2026-05-12 18:59:25.329 -0400
+9b75b171beaae988498536a12af2ab50,IMB_Q02_MATERIAL_TYPES_TOP,Which type of in-store brand material do you find most engaging or useful?,Multi-select (max 3),N/A,Education Material Effectiveness,Low,2026-05-12 18:59:25.329 -0400
+63ddef9f1e10f219d6c35e45a049df60,IMB_Q03_AWARE_NEW_BRANDS,"When new brands or products arrive, how do you usually become aware of them?",Multi-select (max 3),N/A,Awareness Pathways Index,Low,2026-05-12 18:59:25.329 -0400
+4217e10d66f0c64684e4542e17bad3e2,IMB_Q04_BIGGEST_IMPACT_TRY_NEW,"In your opinion, what has the biggest impact on a customer’s decision to try a new brand or product?",Single-select,Categorical,Trial Trigger Index,Low,2026-05-12 18:59:25.329 -0400
+07d232e999372aa0a7280242c4a88139,IMB_Q05_NOTICE_REPS_FREQ,"How often do you notice in-store brand representatives or educators (e.g., pop-ups)?",Single-select,Categorical,Rep Visibility Index,Low,2026-05-12 18:59:25.329 -0400
+5ff8f6542323aa2b4ce0d11570284294,IMB_Q06_VALUE_REP_VISITS,"When brand representatives or pop-ups are present, how valuable are their visits?",Single-select,Categorical,Rep Engagement Value,Low,2026-05-12 18:59:25.329 -0400
+5d5bfed0d49720491d40611012e6342a,IMB_Q07_MARKETING_ELEMENTS_IMPORTANCE_GRID,How important are the following in-store marketing elements when deciding which product or brand to buy or recommend?,Grid,Ordinal,In-Store Priority Index,Low,2026-05-12 18:59:25.329 -0400
+69a6ce38ea00655dba10251ac931bfc6,IMB_Q08_EDUCATION_FORMAT_MOST,"When it comes to education, which format helps you learn the most about products in-store?",Single-select,Categorical,Learning Format Effectiveness,Low,2026-05-12 18:59:25.329 -0400
+f21249114333f02b8b5b80458c6515e9,IMB_Q09_MARKETING_DONE_WELL_OPEN,What’s one brand or product that currently does in-store marketing really well — and why?,Open text,N/A,Qualitative Best Practice Signal,Low,2026-05-12 18:59:25.329 -0400
+304ba8466493a12e48973920e771672b,IMB_Q10_IMPROVE_INSTORE_COMMS_OPEN,What’s one thing brands or stores could do to improve how they communicate or educate in-store?,Open text,N/A,,,2026-05-12 18:59:25.329 -0400
+5ae0c3f57b0e9c92564c55d38c7eda26,REB_Q01_ROLE_PREPAREDNESS,"When starting a new role in cannabis retail, how well do you typically feel prepared?",Single-select,Categorical,Onboarding Readiness Index,Medium,2026-05-12 18:59:25.329 -0400
+7fbfd07770074e4fed26c24c86aa9ab8,REB_Q02_EMPLOYER_SUPPORT_GRID,How much do you agree with the following statements about your employer’s role in supporting your professional growth?,Grid (single-select per row),Likert 5-point,Employer Investment Index,Medium,2026-05-12 18:59:25.329 -0400
+b3c72d94116c311c854a87d23a49fe0b,REB_Q03_REP_VISIT_FREQUENCY,How often would you like to receive brand or sales representative visits in your store?,Single-select,Categorical,Rep Engagement Preference,Low,2026-05-12 18:59:25.329 -0400
+ca440ffac27eec6da66b998ffa1e9d27,REB_Q04_REP_VALUE_TYPES,"When brand representatives visit your store, what type of engagement is most valuable to you?",Multi-select (max 3),N/A,Rep Value Drivers Index,Low,2026-05-12 18:59:25.329 -0400
+d3e76681e6edf45d32f4ae9683397675,REB_Q05_EDU_MATERIAL_FORMATS,"When you receive educational materials from brands, which formats are most helpful?",Multi-select,N/A,Education Format Effectiveness,Low,2026-05-12 18:59:25.329 -0400
+aca92238d47f68d0e4d873c4ee2b0d3d,REB_Q06_EDU_SOURCE_EFFECTIVENESS,How effective do you find education from the following groups?,Grid (single-select per row),Likert 5-point,Education Trust Index,Low,2026-05-12 18:59:25.329 -0400
+039b8e896680014da8cd7d2c363a8cb5,REB_Q07_CURRENT_TRAINING_FREQ,How often do you currently receive formal education or training related to cannabis retail?,Single-select,Categorical,Training Exposure Index,Low,2026-05-12 18:59:25.329 -0400
+95ced25815fe26c9ac2ccc75b5165f43,REB_Q08_IDEAL_REFRESH_FREQ,"In your opinion, how often should cannabis education or product training be refreshed?",Single-select,Categorical,Training Refresh Index,Low,2026-05-12 18:59:25.329 -0400
+aac5dba866ef90a67addbf68fc3222a9,REB_Q09_REGULATOR_SUPPORT,"What do you believe governing bodies (like OCS, AGLC, or Health Canada) could do better to support you?",Multi-select (max 3),N/A,Institutional Support Gap Index,Medium,2026-05-12 18:59:25.329 -0400
+3d7fb4043d00463a0b6fcb97b14b8937,REB_Q10_CAREER_SUPPORT_OPEN,"What's one thing cannabis brands, employers, or regulators could do that would make your career more fulfilling or supported?",Open text,N/A,Qualitative Workforce Insight,High,2026-05-12 18:59:25.329 -0400
+cab47db96d6d11cab900f1766744205b,BHI_RECALL_UNAIDED,What are the first cannabis brands that come to mind? (Unaided recall — up to 3),Open text,N/A,Brand Health Index,Low,2026-05-12 18:59:25.329 -0400
+08709a87730aa3b9bb8bb289b362f248,BHI_AWARENESS_AIDED,Which of the following cannabis brands have you heard of? (Select all that apply),Multi-select,N/A,Brand Health Index,Low,2026-05-12 18:59:25.329 -0400
+e6898c783e37108f3953daa9734de83b,BHI_FAMILIARITY,How familiar are you with this brand?,Single select,Ordinal 4-point,Brand Health Index,Low,2026-05-12 18:59:25.329 -0400
+dc8e1fe2847abc2f83ac01cd73d4ce0b,BHI_TRIAL,Have you ever purchased or consumed products from this brand?,Single select,Ordinal 3-point,Brand Health Index,Low,2026-05-12 18:59:25.329 -0400
+45c9926ebcb0f5b90e2269cc8a74443b,BHI_RECOMMENDATION,On a scale of 0–10 how likely are you to recommend this brand (NPS)?,Linear scale,0–10,Brand Health Index,Low,2026-05-12 18:59:25.329 -0400
+8728da76a0890c0901e1f3f3872a0911,BHI_SENTIMENT,How would you describe your overall feelings about this brand?,Single select,Ordinal 5-point,Brand Health Index,Low,2026-05-12 18:59:25.329 -0400
+e143b7115a21c63f56eac13e24bf1f5b,BHI_DRIVERS,Which factors most positively influence your perception of this brand? (Select all that apply),Multi-select,N/A,Brand Health Index,Low,2026-05-12 18:59:25.329 -0400
+d889f90e59d276fa34e5ef10d4f5cf1a,BHI_COMPARISON,Compared to other cannabis brands you are familiar with how does this brand rank overall?,Single select,Ordinal 5-point,Brand Health Index,Low,2026-05-12 18:59:25.329 -0400
+0b7a422c58ec0fccb06e576f290bbcb6,BHI_PURCHASE_FREQ,How often do you purchase products from this brand?,Single select,Ordinal 5-point,Brand Health Index,Low,2026-05-12 18:59:25.329 -0400
+ccbe9c8b7e6cac83c50ecb46e7cc4d90,BHI_RECOMMEND_FREQ,How often do you recommend this brand to customers or consumers?,Single select,Ordinal 5-point,Brand Health Index,Low,2026-05-12 18:59:25.329 -0400
+d4569c2bf51098d9b85ea898a439f696,BHI_EMERGING_INTEREST,Which cannabis product category are you most interested in exploring further in the next quarter?,Single select,Categorical,Brand Health Index,Low,2026-05-12 18:59:25.329 -0400
+cca181ba2afe567780e4e23df839bc31,BHI_FAIR_VALUE,What price range feels fair for a premium pre-roll or top-tier cannabis product?,Single select,Categorical,Brand Health Index,Low,2026-05-12 18:59:25.329 -0400
+120bee189596116ec761240fe51b02f2,AUTO_89d41c47,"""i experienced product inconsistency across repeat purchases of the same product""",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+07a58fffcc40f357482d87890c0a7753,AUTO_1cb3a662,"a customer wants a high-energy, limonene-forward sativa for daytime productivity. which strain fits best?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+1bf48cd03bc861daccbc832506c8ffc8,AUTO_8e40452d,"after reviewing this page and completing the quiz, how familiar are you with figr now?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+7dc96fa9abc7ea020e0c7bac30681413,AUTO_68a67e12,"after using the product, i felt:",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+00523382e3bf4a9143fa4a827b644f1c,AUTO_ae1a25a1,"before engaging with this page, how familiar were you with figr?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+cd00d76cb03cd580bb51e99e6d53b54f,AUTO_98d4cf9d,can you describe a recent experience where cannabis played a clear role in what you were trying to achieve?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+14bef8433a5c59bfabc1b54ad750c899,AUTO_b937a67b,"compared to competitors, how strong is figr’s value for money?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+f36cd7d45b71cc7a153dca82659f2a75,AUTO_6037d950,"did this information change what you would stock, promote, or recommend?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+e1dcdda9c1392892c3873bf36e9baa78,AUTO_0794939b,"do you prefer buying single pre-rolls, multipacks, or infused formats?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+2e6421a5b3c32af68e1af1293ba4c345,AUTO_f6f9725b,do you prefer craft-grown small-batch flower or large-scale consistent producers?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+f0ad4770b450653ee2e2c49c66f81adb,AUTO_f25b0488,has engaging with figr education materials influenced your recommendation behaviour?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+1df87e9937cbc83c68c9190c3280a68a,AUTO_6ae93322,how authentic does the figr brand feel to you?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+6ffd06b5f44b3b48fb440a22a86cd479,AUTO_e1115f7d,how distinct does figr feel compared to similar brands in its category?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+59e4d0c0a2ca7ffe16e9846b470bfc9e,AUTO_88211db8,how do you prefer to learn or explore cannabis topics?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+faab6ef5b457945b18e0777c9b5b8d8a,AUTO_15025a55,how likely are you to recommend figr to someone else?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+054bfc5331fcd3d424e66d2b13c80cb4,AUTO_ea0fce46,how likely are you to take part in bta micro-learning modules (short interactive learning or trivia with rewards)?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+4f22a0b7e42cc0f2c24c1bb5cd883812,AUTO_29c6373f,how likely are you to try figr in the next 30 days?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+f03555cd828349f1f304836380fd161e,AUTO_998de7f0,how many of your customer are regulars?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+00588438625e8ad593eca53fcc09beca,AUTO_532e59be,how much does structured brand education influence your confidence recommending figr?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+8f343f4e8ff4ed200ad70b96b6865564,AUTO_8c306a5c,how often did you feel uncertain or regretful about that about a purchase?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+a158fa70bc846ee6e61524293dfea71d,AUTO_ffdc933e,how often did you feel uncertain or regretful did you feel about that about a purchase?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+67e825fdf70cb9fa87442e4b0c7cc439,AUTO_ed56dcb1,how often do you purchase cannabis beverages?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+a5703002d8cad16a885f0b5db647cd82,AUTO_072320ee,how soon after a product launches do you usually try it?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+39a2f993f0fd1d1ad25175f15fbed9cf,AUTO_5de3afd9,"if cannabis beverages were a vibe, which best matches yours?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+a63b58aa6f4195e906c33800d369419e,AUTO_5e6dac23,"if you buy multipacks, what matters most?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+fcf7386ce660a72ade09662496d327df,AUTO_080344c0,"in the past month, have you noticed any changes in how or when you use cannabis? what’s different, if anything?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+947bf6101ae880bf1331cffc52740fe1,AUTO_757588b0,in what situation(s) or environment(s) do you typically consume cannabis?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+a140bd7e8548d3159f153028b1c9cc18,AUTO_3fb93998,"in your experience, which audience segment seems least clear about figr?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+4a22a9fbb83f68e3db2f45628a87561e,AUTO_c976094c,"is there a specific situation, moment, or routine where cannabis has played a more noticeable role recently?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+a44c3462e49fda8d735565b3c5d95668,AUTO_b874b43e,is there anything cannabis is not currently helping you with that you wish it did?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+a5b964dbb76d81a1023314cc27a8c703,AUTO_2b6558b2,"in your opinion, what has the biggest impact on your decision to try a new brand or product?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+5d6be6cb2585ac00f9d111322d2a4c04,AUTO_cbd4a887,"how often do you notice in-store product brand representatives or educators (e.g., “brand ambassadors” or pop-ups)?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+371e77ebb9fd7e2657645a0091791eb7,AUTO_26a5737a,what areas would you like bta to focus more on in 2026?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+64577972858445b3b56dc1438941967a,AUTO_a7be94aa,how important are the following in-store marketing elements when deciding which product or brand to buy / recommend?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+153e28f629bb5b7be37819722ccea03a,AUTO_5ae9aeed,which new feature or upgrade would make your bta experience even better?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+90fb0d1db805f2e2abcd785138a91286,AUTO_e5648a7e,top 3 reasons for buying cannabis:,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+3c28ee62546798fe6768d4a2b0abf20c,AUTO_d03b1904,true or false: figr pre-rolls are made using whole flower input only.,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+8e78b911aa1775280ac2d3ca086b9747,AUTO_cfa38603,under what condition would you switch from recommending figr to another brand? (select up to 2),Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+aa9601b3b998a81077b0c9977ce4a381,AUTO_5f095e47,what cannabis formats do you use regularly?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+46dbb551587b7022c42a79d1721b46cc,AUTO_0096d3db,what cannabis topics or content would you most like to see more of?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+6c1d243e112960754929aa109298400e,AUTO_c2d97449,"what do you believe governing bodies (like ocs, aglc, or health canada) could do better to support budtenders and retail workers?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+38aadb3223b3042072e22c5a3fe9d43d,AUTO_80c720ef,what is one thing figr could improve to strengthen its retail performance?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+4ed395608c1c89acefa967addf3c1e01,AUTO_2a9e6904,what is the key advantage of figr’s cold cured resin process?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+8afa18027433206d45cd79f59ebe2bbc,AUTO_9b132b0a,what is the primary reason for your score above?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+60f63dfb415b78b568bf8cd4f33782f0,AUTO_fa609f8c,what most influences your likelihood to recommend figr?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+0ffe7ba7103536dfc55334075da5268d,AUTO_c608d3eb,what motivates you most to engage with cannabis content or communities?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+c78d4bec0459498243613659163dda17,AUTO_fc839057,what percentage (%) of your customers come in alredy knowing the product want?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+1ecc86221aeb077361c671e6d02b4ce6,AUTO_17f8e816,what percentage (%) of your customers decide in store,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+915b86fc4f408ad0fdaaaf685054bd77,AUTO_e235291e,what percentage of figr flower is grown in-house?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+c7a0d6b3b537902e546c742d89f371cc,AUTO_ce131eed,what type of community features would you find most engaging on the bta platform?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+854c9e5a8169b9d85843a60a800c3d82,AUTO_61979f2a,what type of infused pre-roll do you prefer (or recommend most)?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+dd8e2317f919d115ee3a88355c6d0251,AUTO_ad4e2014,what would make you buy or recommend cannabis beverages more often?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+f9e33bc906f84ee3bd3132b7d544825c,AUTO_4771731d,what’s most important when deciding on a new product?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+12a5c522579ead244df209eb36273506,AUTO_b81b8856,what’s one brand you think consistently nails their new launches?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+c69f29cc43fc425776e542f5987faa04,AUTO_3a603407,what’s one thing bta could create or offer that would make your experience more valuable or enjoyable?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+82793bbca61075a17deaf77cb1d914a5,AUTO_4805d6a1,"what’s one thing cannabis brands, employers, or regulators could do that would make your career more fulfilling or supported?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+fa86ebdd2c54d282a9f605cc6c25067f,AUTO_28b9ea22,what’s the #1 thing you look for when buying edibles?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+5ebd1f17da2fc8cf8690f781e35b738a,AUTO_0046ae95,what’s the #1 thing you look for when buying flower?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+7369291b04bae7ad0899c695d05f3d20,AUTO_01f15fcc,what’s the #1 thing you look for when buying pre-rolls?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+71cb24e26a896b9d9b15d66837fcc3b3,AUTO_bbf29268,what’s the #1 thing you look for when buying vapes?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+c1d8c183c3fa82d2bca3fe3077de5e8a,AUTO_6e0ebcc5,what’s your go-to flavour profile?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+0055acf8a2d7233f76ab6190f6ee4951,AUTO_3a603bb5,what’s your go-to size/format?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+9cf995617372e58b405d3b81854ca8d7,AUTO_a364dc2d,"when choosing a cannabis beverage, what matters most to you?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+654a55efce4f9e69ff23bee19326bf8f,AUTO_970e83f2,"when choosing between figr and a competitor, what most drives the final decision?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+f69a98a8d089501fb3eaf44f60765108,AUTO_8aba1efa,"when describing figr to someone else, which message comes to mind first?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+7ec710f31ca763ccc9da5668f4d2bf79,AUTO_027d5b64,"when you engage with bta content, what are you hoping to get out of it most?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+9c3389eb3cd9fdea124febcfd8f3f4f4,AUTO_b6540226,"when you see a “fresh drop” in-store, what makes you most likely to try it?",Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+056d5aeaaf54c302a50a135736824d14,AUTO_32b50392,which beverage format do you prefer?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+4d63f27c86aaf0d2846920874d1918fd,AUTO_6436f5a7,which brand would you recommend most to a friend?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+033e3cb3ad87699538974166e118569f,AUTO_f5b5e9ea,which category of fresh drops excites you most?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+d4d28984ad53d08b8cfc428ed9cbba19,AUTO_3061b034,which element of figr’s brand or product story feels least clear to you?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+55a339dfc47599813d6ed10a5d78d40a,AUTO_a129993e,which feature would most increase your confidence recommending figr pre-rolls?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+72655817afdd82765929e9c2696cc4b4,AUTO_bbd68d1b,which format do you buy most often?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+7f57c042e026921e4a5917908a4c07d6,AUTO_76891dcb,which of the top 7 flower leaders have you tried in the past year?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+ad2f7ecbde6f1edb9d06764ca5bd8342,AUTO_1b7ade8d,which of the top edible leaders have you tried in the past year?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+8de5acdefab5e94ba0ce793e3249606a,AUTO_d52eb2c4,which of the top flower leaders have you tried in the past year?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+f1ebe07ae4012b252a94b8d1ca54e943,AUTO_ead63a74,which of the top pre-roll leaders have you tried in the past year?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+7654b506d6921ed6d50ebc95afd1e71b,AUTO_69cbaaf1,which of the top vape leaders have you tried in the past year?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+4eb7eb4fb76de2d7baecfb77e7b27860,AUTO_90da551e,which type of education most strengthens your confidence when recommending figr?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+044a51bf927ee55569578331c10af417,AUTO_01ecf135,why do you usually choose pre-rolls over flower?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+1f79292aa9a1f89a7bc21d12bb97da6f,AUTO_ac4b45f8,why do you usually choose/recommend pre-rolls over flower?,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400
+089fbb56d287c8588fe16eeebb9d6fa3,AUTO_9e836256,“i  usually feel confident knowing who a product would be right for./ recommending a product to someone”,Unknown,,Unmapped,Low,2026-05-12 18:59:25.329 -0400

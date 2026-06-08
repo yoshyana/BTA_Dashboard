@@ -1,0 +1,8 @@
+metric,value
+profile_users_total,539
+responding_users_total,224
+responding_users_with_signup_date,224
+signup_cohort_months,8
+activity_window_months,7
+max_months_since_signup,9
+valid_activity_user_month_rows,376

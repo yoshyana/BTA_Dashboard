@@ -1,0 +1,6 @@
+segment,total_users,valid_points_users,excluded_users,zero_earned_users,median_lifetime_points,median_current_balance,median_points_spent_clean,avg_utilization_pct,median_utilization_pct,users_with_utilization,segment_type
+All users,539,537,2,297,0.0,0.0,0.0,2.8422622677593665,1.4344629729245113,241,overall
+Budtender,239,238,1,105,4240.0,4240.0,0.0,2.9698501060216738,1.8216045448075593,134,role
+Consumer,117,116,1,68,0.0,0.0,0.0,2.8781146790603493,1.2597662086844779,48,role
+Store Manager,114,114,0,58,0.0,0.0,0.0,2.4877778264767776,0.4866277900663583,56,role
+Missing role,69,69,0,66,0.0,0.0,0.0,3.186743148502231,0.0,3,role

@@ -1,0 +1,10 @@
+metric,value
+linear_scale_responses_total,2023
+linear_scale_responses_numeric,2015
+attempt_blocks_total_user_survey_timestamp,605
+scored_blocks_n_ge_3,245
+unscored_blocks_n_lt_3,360
+straight_lining_flags_variance_0,7
+unique_users_in_linear_scale,186
+unique_users_flagged,7
+minimum_block_size_rule,3

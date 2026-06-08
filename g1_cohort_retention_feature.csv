@@ -1,0 +1,311 @@
+cohort_month,bta_user_role,months_since_signup,cohort_responding_users,active_users,retention_rate,retention_pct,role_split
+2025-07,All roles,0,1,0,0.0,0.0,All roles
+2025-07,All roles,1,1,0,0.0,0.0,All roles
+2025-07,All roles,2,1,0,0.0,0.0,All roles
+2025-07,All roles,3,1,0,0.0,0.0,All roles
+2025-07,All roles,4,1,0,0.0,0.0,All roles
+2025-07,All roles,5,1,0,0.0,0.0,All roles
+2025-07,All roles,6,1,0,0.0,0.0,All roles
+2025-07,All roles,7,1,0,0.0,0.0,All roles
+2025-07,All roles,8,1,1,1.0,100.0,All roles
+2025-07,All roles,9,1,1,1.0,100.0,All roles
+2025-11,All roles,0,16,13,0.8125,81.25,All roles
+2025-11,All roles,1,16,3,0.1875,18.75,All roles
+2025-11,All roles,2,16,7,0.4375,43.75,All roles
+2025-11,All roles,3,16,4,0.25,25.0,All roles
+2025-11,All roles,4,16,4,0.25,25.0,All roles
+2025-11,All roles,5,16,2,0.125,12.5,All roles
+2025-11,All roles,6,16,2,0.125,12.5,All roles
+2025-11,All roles,7,16,0,0.0,0.0,All roles
+2025-11,All roles,8,16,0,0.0,0.0,All roles
+2025-11,All roles,9,16,0,0.0,0.0,All roles
+2025-12,All roles,0,68,36,0.5294117647058824,52.94,All roles
+2025-12,All roles,1,68,25,0.36764705882352944,36.76,All roles
+2025-12,All roles,2,68,19,0.27941176470588236,27.94,All roles
+2025-12,All roles,3,68,23,0.3382352941176471,33.82,All roles
+2025-12,All roles,4,68,16,0.23529411764705882,23.53,All roles
+2025-12,All roles,5,68,13,0.19117647058823528,19.12,All roles
+2025-12,All roles,6,68,0,0.0,0.0,All roles
+2025-12,All roles,7,68,0,0.0,0.0,All roles
+2025-12,All roles,8,68,0,0.0,0.0,All roles
+2025-12,All roles,9,68,0,0.0,0.0,All roles
+2026-01,All roles,0,65,48,0.7384615384615385,73.85,All roles
+2026-01,All roles,1,65,25,0.38461538461538464,38.46,All roles
+2026-01,All roles,2,65,13,0.2,20.0,All roles
+2026-01,All roles,3,65,8,0.12307692307692308,12.31,All roles
+2026-01,All roles,4,65,5,0.07692307692307693,7.69,All roles
+2026-01,All roles,5,65,0,0.0,0.0,All roles
+2026-01,All roles,6,65,0,0.0,0.0,All roles
+2026-01,All roles,7,65,0,0.0,0.0,All roles
+2026-01,All roles,8,65,0,0.0,0.0,All roles
+2026-01,All roles,9,65,0,0.0,0.0,All roles
+2026-02,All roles,0,22,18,0.8181818181818182,81.82,All roles
+2026-02,All roles,1,22,13,0.5909090909090909,59.09,All roles
+2026-02,All roles,2,22,9,0.4090909090909091,40.91,All roles
+2026-02,All roles,3,22,5,0.22727272727272727,22.73,All roles
+2026-02,All roles,4,22,0,0.0,0.0,All roles
+2026-02,All roles,5,22,0,0.0,0.0,All roles
+2026-02,All roles,6,22,0,0.0,0.0,All roles
+2026-02,All roles,7,22,0,0.0,0.0,All roles
+2026-02,All roles,8,22,0,0.0,0.0,All roles
+2026-02,All roles,9,22,0,0.0,0.0,All roles
+2026-03,All roles,0,17,14,0.8235294117647058,82.35,All roles
+2026-03,All roles,1,17,5,0.29411764705882354,29.41,All roles
+2026-03,All roles,2,17,4,0.23529411764705882,23.53,All roles
+2026-03,All roles,3,17,0,0.0,0.0,All roles
+2026-03,All roles,4,17,0,0.0,0.0,All roles
+2026-03,All roles,5,17,0,0.0,0.0,All roles
+2026-03,All roles,6,17,0,0.0,0.0,All roles
+2026-03,All roles,7,17,0,0.0,0.0,All roles
+2026-03,All roles,8,17,0,0.0,0.0,All roles
+2026-03,All roles,9,17,0,0.0,0.0,All roles
+2026-04,All roles,0,18,13,0.7222222222222222,72.22,All roles
+2026-04,All roles,1,18,10,0.5555555555555556,55.56,All roles
+2026-04,All roles,2,18,0,0.0,0.0,All roles
+2026-04,All roles,3,18,0,0.0,0.0,All roles
+2026-04,All roles,4,18,0,0.0,0.0,All roles
+2026-04,All roles,5,18,0,0.0,0.0,All roles
+2026-04,All roles,6,18,0,0.0,0.0,All roles
+2026-04,All roles,7,18,0,0.0,0.0,All roles
+2026-04,All roles,8,18,0,0.0,0.0,All roles
+2026-04,All roles,9,18,0,0.0,0.0,All roles
+2026-05,All roles,0,17,17,1.0,100.0,All roles
+2026-05,All roles,1,17,0,0.0,0.0,All roles
+2026-05,All roles,2,17,0,0.0,0.0,All roles
+2026-05,All roles,3,17,0,0.0,0.0,All roles
+2026-05,All roles,4,17,0,0.0,0.0,All roles
+2026-05,All roles,5,17,0,0.0,0.0,All roles
+2026-05,All roles,6,17,0,0.0,0.0,All roles
+2026-05,All roles,7,17,0,0.0,0.0,All roles
+2026-05,All roles,8,17,0,0.0,0.0,All roles
+2026-05,All roles,9,17,0,0.0,0.0,All roles
+2025-11,Budtender,0,7,6,0.8571428571428571,85.71,Role split
+2025-11,Budtender,1,7,0,0.0,0.0,Role split
+2025-11,Budtender,2,7,2,0.2857142857142857,28.57,Role split
+2025-11,Budtender,3,7,3,0.42857142857142855,42.86,Role split
+2025-11,Budtender,4,7,2,0.2857142857142857,28.57,Role split
+2025-11,Budtender,5,7,1,0.14285714285714285,14.29,Role split
+2025-11,Budtender,6,7,0,0.0,0.0,Role split
+2025-11,Budtender,7,7,0,0.0,0.0,Role split
+2025-11,Budtender,8,7,0,0.0,0.0,Role split
+2025-11,Budtender,9,7,0,0.0,0.0,Role split
+2025-12,Budtender,0,37,20,0.5405405405405406,54.05,Role split
+2025-12,Budtender,1,37,14,0.3783783783783784,37.84,Role split
+2025-12,Budtender,2,37,9,0.24324324324324326,24.32,Role split
+2025-12,Budtender,3,37,15,0.40540540540540543,40.54,Role split
+2025-12,Budtender,4,37,8,0.21621621621621623,21.62,Role split
+2025-12,Budtender,5,37,6,0.16216216216216217,16.22,Role split
+2025-12,Budtender,6,37,0,0.0,0.0,Role split
+2025-12,Budtender,7,37,0,0.0,0.0,Role split
+2025-12,Budtender,8,37,0,0.0,0.0,Role split
+2025-12,Budtender,9,37,0,0.0,0.0,Role split
+2026-01,Budtender,0,34,24,0.7058823529411765,70.59,Role split
+2026-01,Budtender,1,34,15,0.4411764705882353,44.12,Role split
+2026-01,Budtender,2,34,8,0.23529411764705882,23.53,Role split
+2026-01,Budtender,3,34,2,0.058823529411764705,5.88,Role split
+2026-01,Budtender,4,34,2,0.058823529411764705,5.88,Role split
+2026-01,Budtender,5,34,0,0.0,0.0,Role split
+2026-01,Budtender,6,34,0,0.0,0.0,Role split
+2026-01,Budtender,7,34,0,0.0,0.0,Role split
+2026-01,Budtender,8,34,0,0.0,0.0,Role split
+2026-01,Budtender,9,34,0,0.0,0.0,Role split
+2026-02,Budtender,0,10,8,0.8,80.0,Role split
+2026-02,Budtender,1,10,6,0.6,60.0,Role split
+2026-02,Budtender,2,10,3,0.3,30.0,Role split
+2026-02,Budtender,3,10,1,0.1,10.0,Role split
+2026-02,Budtender,4,10,0,0.0,0.0,Role split
+2026-02,Budtender,5,10,0,0.0,0.0,Role split
+2026-02,Budtender,6,10,0,0.0,0.0,Role split
+2026-02,Budtender,7,10,0,0.0,0.0,Role split
+2026-02,Budtender,8,10,0,0.0,0.0,Role split
+2026-02,Budtender,9,10,0,0.0,0.0,Role split
+2026-03,Budtender,0,10,9,0.9,90.0,Role split
+2026-03,Budtender,1,10,3,0.3,30.0,Role split
+2026-03,Budtender,2,10,2,0.2,20.0,Role split
+2026-03,Budtender,3,10,0,0.0,0.0,Role split
+2026-03,Budtender,4,10,0,0.0,0.0,Role split
+2026-03,Budtender,5,10,0,0.0,0.0,Role split
+2026-03,Budtender,6,10,0,0.0,0.0,Role split
+2026-03,Budtender,7,10,0,0.0,0.0,Role split
+2026-03,Budtender,8,10,0,0.0,0.0,Role split
+2026-03,Budtender,9,10,0,0.0,0.0,Role split
+2026-04,Budtender,0,13,8,0.6153846153846154,61.54,Role split
+2026-04,Budtender,1,13,9,0.6923076923076923,69.23,Role split
+2026-04,Budtender,2,13,0,0.0,0.0,Role split
+2026-04,Budtender,3,13,0,0.0,0.0,Role split
+2026-04,Budtender,4,13,0,0.0,0.0,Role split
+2026-04,Budtender,5,13,0,0.0,0.0,Role split
+2026-04,Budtender,6,13,0,0.0,0.0,Role split
+2026-04,Budtender,7,13,0,0.0,0.0,Role split
+2026-04,Budtender,8,13,0,0.0,0.0,Role split
+2026-04,Budtender,9,13,0,0.0,0.0,Role split
+2026-05,Budtender,0,11,11,1.0,100.0,Role split
+2026-05,Budtender,1,11,0,0.0,0.0,Role split
+2026-05,Budtender,2,11,0,0.0,0.0,Role split
+2026-05,Budtender,3,11,0,0.0,0.0,Role split
+2026-05,Budtender,4,11,0,0.0,0.0,Role split
+2026-05,Budtender,5,11,0,0.0,0.0,Role split
+2026-05,Budtender,6,11,0,0.0,0.0,Role split
+2026-05,Budtender,7,11,0,0.0,0.0,Role split
+2026-05,Budtender,8,11,0,0.0,0.0,Role split
+2026-05,Budtender,9,11,0,0.0,0.0,Role split
+2025-11,Consumer,0,9,7,0.7777777777777778,77.78,Role split
+2025-11,Consumer,1,9,3,0.3333333333333333,33.33,Role split
+2025-11,Consumer,2,9,5,0.5555555555555556,55.56,Role split
+2025-11,Consumer,3,9,1,0.1111111111111111,11.11,Role split
+2025-11,Consumer,4,9,2,0.2222222222222222,22.22,Role split
+2025-11,Consumer,5,9,1,0.1111111111111111,11.11,Role split
+2025-11,Consumer,6,9,2,0.2222222222222222,22.22,Role split
+2025-11,Consumer,7,9,0,0.0,0.0,Role split
+2025-11,Consumer,8,9,0,0.0,0.0,Role split
+2025-11,Consumer,9,9,0,0.0,0.0,Role split
+2025-12,Consumer,0,12,8,0.6666666666666666,66.67,Role split
+2025-12,Consumer,1,12,3,0.25,25.0,Role split
+2025-12,Consumer,2,12,3,0.25,25.0,Role split
+2025-12,Consumer,3,12,2,0.16666666666666666,16.67,Role split
+2025-12,Consumer,4,12,4,0.3333333333333333,33.33,Role split
+2025-12,Consumer,5,12,3,0.25,25.0,Role split
+2025-12,Consumer,6,12,0,0.0,0.0,Role split
+2025-12,Consumer,7,12,0,0.0,0.0,Role split
+2025-12,Consumer,8,12,0,0.0,0.0,Role split
+2025-12,Consumer,9,12,0,0.0,0.0,Role split
+2026-01,Consumer,0,14,12,0.8571428571428571,85.71,Role split
+2026-01,Consumer,1,14,2,0.14285714285714285,14.29,Role split
+2026-01,Consumer,2,14,0,0.0,0.0,Role split
+2026-01,Consumer,3,14,3,0.21428571428571427,21.43,Role split
+2026-01,Consumer,4,14,1,0.07142857142857142,7.14,Role split
+2026-01,Consumer,5,14,0,0.0,0.0,Role split
+2026-01,Consumer,6,14,0,0.0,0.0,Role split
+2026-01,Consumer,7,14,0,0.0,0.0,Role split
+2026-01,Consumer,8,14,0,0.0,0.0,Role split
+2026-01,Consumer,9,14,0,0.0,0.0,Role split
+2026-02,Consumer,0,7,6,0.8571428571428571,85.71,Role split
+2026-02,Consumer,1,7,4,0.5714285714285714,57.14,Role split
+2026-02,Consumer,2,7,2,0.2857142857142857,28.57,Role split
+2026-02,Consumer,3,7,3,0.42857142857142855,42.86,Role split
+2026-02,Consumer,4,7,0,0.0,0.0,Role split
+2026-02,Consumer,5,7,0,0.0,0.0,Role split
+2026-02,Consumer,6,7,0,0.0,0.0,Role split
+2026-02,Consumer,7,7,0,0.0,0.0,Role split
+2026-02,Consumer,8,7,0,0.0,0.0,Role split
+2026-02,Consumer,9,7,0,0.0,0.0,Role split
+2026-03,Consumer,0,2,2,1.0,100.0,Role split
+2026-03,Consumer,1,2,0,0.0,0.0,Role split
+2026-03,Consumer,2,2,1,0.5,50.0,Role split
+2026-03,Consumer,3,2,0,0.0,0.0,Role split
+2026-03,Consumer,4,2,0,0.0,0.0,Role split
+2026-03,Consumer,5,2,0,0.0,0.0,Role split
+2026-03,Consumer,6,2,0,0.0,0.0,Role split
+2026-03,Consumer,7,2,0,0.0,0.0,Role split
+2026-03,Consumer,8,2,0,0.0,0.0,Role split
+2026-03,Consumer,9,2,0,0.0,0.0,Role split
+2026-04,Consumer,0,3,3,1.0,100.0,Role split
+2026-04,Consumer,1,3,0,0.0,0.0,Role split
+2026-04,Consumer,2,3,0,0.0,0.0,Role split
+2026-04,Consumer,3,3,0,0.0,0.0,Role split
+2026-04,Consumer,4,3,0,0.0,0.0,Role split
+2026-04,Consumer,5,3,0,0.0,0.0,Role split
+2026-04,Consumer,6,3,0,0.0,0.0,Role split
+2026-04,Consumer,7,3,0,0.0,0.0,Role split
+2026-04,Consumer,8,3,0,0.0,0.0,Role split
+2026-04,Consumer,9,3,0,0.0,0.0,Role split
+2026-05,Consumer,0,1,1,1.0,100.0,Role split
+2026-05,Consumer,1,1,0,0.0,0.0,Role split
+2026-05,Consumer,2,1,0,0.0,0.0,Role split
+2026-05,Consumer,3,1,0,0.0,0.0,Role split
+2026-05,Consumer,4,1,0,0.0,0.0,Role split
+2026-05,Consumer,5,1,0,0.0,0.0,Role split
+2026-05,Consumer,6,1,0,0.0,0.0,Role split
+2026-05,Consumer,7,1,0,0.0,0.0,Role split
+2026-05,Consumer,8,1,0,0.0,0.0,Role split
+2026-05,Consumer,9,1,0,0.0,0.0,Role split
+2025-12,Store Manager,0,19,8,0.42105263157894735,42.11,Role split
+2025-12,Store Manager,1,19,8,0.42105263157894735,42.11,Role split
+2025-12,Store Manager,2,19,7,0.3684210526315789,36.84,Role split
+2025-12,Store Manager,3,19,6,0.3157894736842105,31.58,Role split
+2025-12,Store Manager,4,19,4,0.21052631578947367,21.05,Role split
+2025-12,Store Manager,5,19,4,0.21052631578947367,21.05,Role split
+2025-12,Store Manager,6,19,0,0.0,0.0,Role split
+2025-12,Store Manager,7,19,0,0.0,0.0,Role split
+2025-12,Store Manager,8,19,0,0.0,0.0,Role split
+2025-12,Store Manager,9,19,0,0.0,0.0,Role split
+2026-01,Store Manager,0,16,11,0.6875,68.75,Role split
+2026-01,Store Manager,1,16,8,0.5,50.0,Role split
+2026-01,Store Manager,2,16,5,0.3125,31.25,Role split
+2026-01,Store Manager,3,16,3,0.1875,18.75,Role split
+2026-01,Store Manager,4,16,2,0.125,12.5,Role split
+2026-01,Store Manager,5,16,0,0.0,0.0,Role split
+2026-01,Store Manager,6,16,0,0.0,0.0,Role split
+2026-01,Store Manager,7,16,0,0.0,0.0,Role split
+2026-01,Store Manager,8,16,0,0.0,0.0,Role split
+2026-01,Store Manager,9,16,0,0.0,0.0,Role split
+2026-02,Store Manager,0,5,4,0.8,80.0,Role split
+2026-02,Store Manager,1,5,3,0.6,60.0,Role split
+2026-02,Store Manager,2,5,4,0.8,80.0,Role split
+2026-02,Store Manager,3,5,1,0.2,20.0,Role split
+2026-02,Store Manager,4,5,0,0.0,0.0,Role split
+2026-02,Store Manager,5,5,0,0.0,0.0,Role split
+2026-02,Store Manager,6,5,0,0.0,0.0,Role split
+2026-02,Store Manager,7,5,0,0.0,0.0,Role split
+2026-02,Store Manager,8,5,0,0.0,0.0,Role split
+2026-02,Store Manager,9,5,0,0.0,0.0,Role split
+2026-03,Store Manager,0,4,2,0.5,50.0,Role split
+2026-03,Store Manager,1,4,2,0.5,50.0,Role split
+2026-03,Store Manager,2,4,1,0.25,25.0,Role split
+2026-03,Store Manager,3,4,0,0.0,0.0,Role split
+2026-03,Store Manager,4,4,0,0.0,0.0,Role split
+2026-03,Store Manager,5,4,0,0.0,0.0,Role split
+2026-03,Store Manager,6,4,0,0.0,0.0,Role split
+2026-03,Store Manager,7,4,0,0.0,0.0,Role split
+2026-03,Store Manager,8,4,0,0.0,0.0,Role split
+2026-03,Store Manager,9,4,0,0.0,0.0,Role split
+2026-04,Store Manager,0,2,2,1.0,100.0,Role split
+2026-04,Store Manager,1,2,1,0.5,50.0,Role split
+2026-04,Store Manager,2,2,0,0.0,0.0,Role split
+2026-04,Store Manager,3,2,0,0.0,0.0,Role split
+2026-04,Store Manager,4,2,0,0.0,0.0,Role split
+2026-04,Store Manager,5,2,0,0.0,0.0,Role split
+2026-04,Store Manager,6,2,0,0.0,0.0,Role split
+2026-04,Store Manager,7,2,0,0.0,0.0,Role split
+2026-04,Store Manager,8,2,0,0.0,0.0,Role split
+2026-04,Store Manager,9,2,0,0.0,0.0,Role split
+2026-05,Store Manager,0,5,5,1.0,100.0,Role split
+2026-05,Store Manager,1,5,0,0.0,0.0,Role split
+2026-05,Store Manager,2,5,0,0.0,0.0,Role split
+2026-05,Store Manager,3,5,0,0.0,0.0,Role split
+2026-05,Store Manager,4,5,0,0.0,0.0,Role split
+2026-05,Store Manager,5,5,0,0.0,0.0,Role split
+2026-05,Store Manager,6,5,0,0.0,0.0,Role split
+2026-05,Store Manager,7,5,0,0.0,0.0,Role split
+2026-05,Store Manager,8,5,0,0.0,0.0,Role split
+2026-05,Store Manager,9,5,0,0.0,0.0,Role split
+2025-07,Unknown,0,1,0,0.0,0.0,Role split
+2025-07,Unknown,1,1,0,0.0,0.0,Role split
+2025-07,Unknown,2,1,0,0.0,0.0,Role split
+2025-07,Unknown,3,1,0,0.0,0.0,Role split
+2025-07,Unknown,4,1,0,0.0,0.0,Role split
+2025-07,Unknown,5,1,0,0.0,0.0,Role split
+2025-07,Unknown,6,1,0,0.0,0.0,Role split
+2025-07,Unknown,7,1,0,0.0,0.0,Role split
+2025-07,Unknown,8,1,1,1.0,100.0,Role split
+2025-07,Unknown,9,1,1,1.0,100.0,Role split
+2026-01,Unknown,0,1,1,1.0,100.0,Role split
+2026-01,Unknown,1,1,0,0.0,0.0,Role split
+2026-01,Unknown,2,1,0,0.0,0.0,Role split
+2026-01,Unknown,3,1,0,0.0,0.0,Role split
+2026-01,Unknown,4,1,0,0.0,0.0,Role split
+2026-01,Unknown,5,1,0,0.0,0.0,Role split
+2026-01,Unknown,6,1,0,0.0,0.0,Role split
+2026-01,Unknown,7,1,0,0.0,0.0,Role split
+2026-01,Unknown,8,1,0,0.0,0.0,Role split
+2026-01,Unknown,9,1,0,0.0,0.0,Role split
+2026-03,Unknown,0,1,1,1.0,100.0,Role split
+2026-03,Unknown,1,1,0,0.0,0.0,Role split
+2026-03,Unknown,2,1,0,0.0,0.0,Role split
+2026-03,Unknown,3,1,0,0.0,0.0,Role split
+2026-03,Unknown,4,1,0,0.0,0.0,Role split
+2026-03,Unknown,5,1,0,0.0,0.0,Role split
+2026-03,Unknown,6,1,0,0.0,0.0,Role split
+2026-03,Unknown,7,1,0,0.0,0.0,Role split
+2026-03,Unknown,8,1,0,0.0,0.0,Role split
+2026-03,Unknown,9,1,0,0.0,0.0,Role split
